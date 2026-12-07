@@ -4,8 +4,8 @@
     "name": "navistau"
   },
   "metadata": {
-    "description": "Claude Code plugins by Navist",
-    "version": "1.0.0"
+    "description": "Multi-harness coding-agent plugins by Navist (Claude Code, Antigravity, Codex, Cursor, Gemini CLI, Pi)",
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -18,11 +18,12 @@
         "sha": "a13e3ae8a710746962323d9e2248cb0a808bcd5d"
       },
       "version": "0.4.0",
-      "description": "Search past Claude Code conversation history — find decisions, context, and rationale from earlier sessions",
+      "description": "Search past conversation history — find decisions, context, and rationale from earlier sessions",
       "homepage": "https://github.com/navistau/claude-stenographer",
       "repository": "https://github.com/navistau/claude-stenographer",
       "license": "MIT",
       "keywords": [
+        "agent-plugin",
         "claude-code",
         "search",
         "conversation-history",
@@ -39,11 +40,12 @@
         "sha": "13d3b3ace37562d62b14bf28cac5b4e6c36d6058"
       },
       "version": "2.0.3",
-      "description": "Work alongside Claude in your tmux panes — shared-workspace CLI (tb) with a scope/grant/freshness security model and a secrets vault",
+      "description": "Work alongside agents in your tmux panes — shared-workspace CLI (tb) with a scope/grant/freshness security model and a secrets vault",
       "homepage": "https://github.com/navistau/claude-tmux-bridge",
       "repository": "https://github.com/navistau/claude-tmux-bridge",
       "license": "AGPL-3.0-only",
       "keywords": [
+        "agent-plugin",
         "claude-code",
         "tmux",
         "terminal",
@@ -65,6 +67,7 @@
       "repository": "https://github.com/navistau/claude-tmux-director",
       "license": "AGPL-3.0-only",
       "keywords": [
+        "agent-plugin",
         "claude-code",
         "tmux",
         "orchestration",

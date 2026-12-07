@@ -1,0 +1,47 @@
+{
+  "name": "navistau",
+  "displayName": "Navist Agent Plugins",
+  "owner": {
+    "name": "navistau"
+  },
+  "description": "Multi-harness coding-agent plugins by Navist (Claude Code, Antigravity, Codex, Cursor, Gemini CLI, Pi)",
+  "version": "1.1.0",
+  "plugins": [
+    {
+      "name": "stenographer",
+      "version": "0.4.0",
+      "category": "Productivity",
+      "description": "Search past conversation history — find decisions, context, and rationale from earlier sessions",
+      "repo": "https://github.com/navistau/claude-stenographer",
+      "path": "plugin",
+      "ref": "v0.4.0",
+      "sha": "a13e3ae8a710746962323d9e2248cb0a808bcd5d",
+      "license": "MIT",
+      "keywords": ["agent-plugin", "claude-code", "search", "conversation-history", "memory"]
+    },
+    {
+      "name": "tmux-bridge",
+      "version": "2.0.3",
+      "category": "Development",
+      "description": "Work alongside agents in your tmux panes — shared-workspace CLI (tb) with a scope/grant/freshness security model and a secrets vault",
+      "repo": "https://github.com/navistau/claude-tmux-bridge",
+      "path": "plugin",
+      "ref": "v2.0.3",
+      "sha": "13d3b3ace37562d62b14bf28cac5b4e6c36d6058",
+      "license": "AGPL-3.0-only",
+      "keywords": ["agent-plugin", "claude-code", "tmux", "terminal", "shared-workspace"]
+    },
+    {
+      "name": "tmux-director",
+      "version": "0.1.2",
+      "category": "Development",
+      "description": "Label-addressed tmux fleet topology — td creates, lists, and culls sessions/windows/panes by stable paths",
+      "repo": "https://github.com/navistau/claude-tmux-director",
+      "path": "plugin",
+      "ref": "v0.1.2",
+      "sha": "c218d4acc00708aa9f0389db01d8878937e51510",
+      "license": "AGPL-3.0-only",
+      "keywords": ["agent-plugin", "claude-code", "tmux", "orchestration", "topology"]
+    }
+  ]
+}

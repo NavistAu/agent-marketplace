@@ -1,0 +1,56 @@
+{
+  "name": "navistau",
+  "interface": {
+    "displayName": "Navist Agent Plugins"
+  },
+  "plugins": [
+    {
+      "name": "stenographer",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/navistau/claude-stenographer.git",
+        "path": "plugin",
+        "ref": "v0.4.0",
+        "sha": "a13e3ae8a710746962323d9e2248cb0a808bcd5d"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "description": "Search past conversation history — find decisions, context, and rationale from earlier sessions"
+    },
+    {
+      "name": "tmux-bridge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/navistau/claude-tmux-bridge.git",
+        "path": "plugin",
+        "ref": "v2.0.3",
+        "sha": "13d3b3ace37562d62b14bf28cac5b4e6c36d6058"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development",
+      "description": "Work alongside agents in your tmux panes — shared-workspace CLI (tb) with a scope/grant/freshness security model and a secrets vault"
+    },
+    {
+      "name": "tmux-director",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/navistau/claude-tmux-director.git",
+        "path": "plugin",
+        "ref": "v0.1.2",
+        "sha": "c218d4acc00708aa9f0389db01d8878937e51510"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development",
+      "description": "Label-addressed tmux fleet topology — td creates, lists, and culls sessions/windows/panes by stable paths"
+    }
+  ]
+}
