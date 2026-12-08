@@ -8,6 +8,18 @@
   "version": "1.1.0",
   "plugins": [
     {
+      "name": "comb",
+      "version": "0.12.1",
+      "category": "Development",
+      "description": "Beachcomber (comb) agent plugin — Claude Code session state provider, built-in comb statusline, and the comb skill",
+      "repo": "https://github.com/NavistAu/beachcomber",
+      "path": "plugin",
+      "ref": "v0.12.1",
+      "sha": "c125c50974c2508780bdf2dfa22a65830c34bed5",
+      "license": "MIT",
+      "keywords": ["agent-plugin", "claude-code", "beachcomber", "comb", "statusline", "context-cache"]
+    },
+    {
       "name": "stenographer",
       "version": "0.4.0",
       "category": "Productivity",

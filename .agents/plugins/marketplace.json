@@ -5,6 +5,22 @@
   },
   "plugins": [
     {
+      "name": "comb",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/NavistAu/beachcomber.git",
+        "path": "plugin",
+        "ref": "v0.12.1",
+        "sha": "c125c50974c2508780bdf2dfa22a65830c34bed5"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development",
+      "description": "Beachcomber (comb) agent plugin — Claude Code session state provider, built-in comb statusline, and the comb skill"
+    },
+    {
       "name": "stenographer",
       "source": {
         "source": "git-subdir",
