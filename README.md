@@ -8,7 +8,7 @@ Catalog source of truth: [`catalog.json`](catalog.json) (run `scripts/build-cata
 
 ### Claude Code
 ```sh
-claude plugin marketplace add navistau/claude-marketplace
+claude plugin marketplace add navistau/agent-marketplace
 claude plugin install <name>@navistau
 ```
 Catalog: [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json).

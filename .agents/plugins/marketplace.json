@@ -8,7 +8,7 @@
       "name": "stenographer",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/navistau/claude-stenographer.git",
+        "url": "https://github.com/navistau/agent-stenographer.git",
         "path": "plugin",
         "ref": "v0.4.0",
         "sha": "a13e3ae8a710746962323d9e2248cb0a808bcd5d"
@@ -24,7 +24,7 @@
       "name": "tmux-bridge",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/navistau/claude-tmux-bridge.git",
+        "url": "https://github.com/navistau/agent-tmux-bridge.git",
         "path": "plugin",
         "ref": "v2.0.3",
         "sha": "13d3b3ace37562d62b14bf28cac5b4e6c36d6058"
@@ -40,7 +40,7 @@
       "name": "tmux-director",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/navistau/claude-tmux-director.git",
+        "url": "https://github.com/navistau/agent-tmux-director.git",
         "path": "plugin",
         "ref": "v0.1.2",
         "sha": "c218d4acc00708aa9f0389db01d8878937e51510"
